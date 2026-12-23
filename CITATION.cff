@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "若使用本仓库的代码或数据，请引用下列学位论文。"
+title: "基于几何与语义协同的单视图三维复原与理解方法研究"
+authors:
+  - family-names: Huang
+    given-names: Wenquan
+    name-suffix: ""
+    alias: 黄文全
+type: thesis
+year: 2026
+keywords:
+  - single-view 3D reconstruction
+  - point cloud completion
+  - cultural heritage
+  - diffusion prior
+  - cross-modal attention
+license: MIT

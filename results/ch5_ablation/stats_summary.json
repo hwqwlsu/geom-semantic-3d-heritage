@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "ch3d_full_adapt035": 1405,
+    "shrec_full_adapt035": 1455,
+    "ch3d_nobnd_adapt035": 1405,
+    "shrec_nobnd_adapt035": 1455,
+    "ch3d_nosmooth_adapt035": 1405,
+    "shrec_nosmooth_adapt035": 1455,
+    "ch3d_nowarmup_adapt035": 1405,
+    "shrec_nowarmup_adapt035": 1455,
+    "ch3d_nodiff_hi": 562,
+    "shrec_nodiff_hi": 582
+  },
+  "merge_dir": "C:\\Users\\\u9ec4\u6587\u5168\\Documents\\Trae-CN\\temp_20261031_01\\cloud_results\\merged"
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# 大体积二进制与权重（单独获取）
+*.pth
+*.pt
+*.ckpt
+*.tar.gz
+*.tgz
+*.zip
+checkpoints/
