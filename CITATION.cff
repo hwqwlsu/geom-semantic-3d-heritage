@@ -15,3 +15,8 @@ keywords:
   - diffusion prior
   - cross-modal attention
 license: MIT
+repository-code: "https://github.com/hwqwlsu/geom-semantic-3d-heritage"
+identifiers:
+  - type: doi
+    value: "10.17632/dz6dmtmvks.1"
+    description: "Companion code and sample data (Mendeley Data)"

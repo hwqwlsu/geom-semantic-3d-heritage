@@ -4,6 +4,7 @@
 
 - 论文正文：按培养单位要求暂不随仓库公开；引用信息见 [CITATION.cff](CITATION.cff)
 - 数据样例包：`thesis_data_sample_20261223.zip`（288 个样本，约 98 MB，见 Release）
+- 数据存档：本仓库同步存档于 Mendeley Data，DOI: [10.17632/dz6dmtmvks.1](https://doi.org/10.17632/dz6dmtmvks.1)
 - 完整数据：见 [DATA.md](DATA.md)（数据集来源、许可以及获取方式）
 
 ## 目录结构

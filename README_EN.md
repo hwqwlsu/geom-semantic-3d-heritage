@@ -4,6 +4,8 @@ Companion repository for the PhD dissertation *Geometry–Semantics Co-Driven Si
 
 Contents: core code for each chapter, sample inputs (6 damage levels × 6 cultural-heritage categories), per-case evaluation records, summary tables, and selected figures.
 
+Archived on Mendeley Data: DOI [10.17632/dz6dmtmvks.1](https://doi.org/10.17632/dz6dmtmvks.1).
+
 ```
 code/ch3_geometry_priors/   Ch.3 multi-prior geometric constraints (depth / normal / boundary) + Gaussian refinement
 code/ch3_rendering/         Ch.3 dataset rendering and camera utilities

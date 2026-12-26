@@ -1,5 +1,7 @@
 # 数据说明
 
+数据存档：Mendeley Data，DOI [10.17632/dz6dmtmvks.1](https://doi.org/10.17632/dz6dmtmvks.1)（与 GitHub 仓库 `hwqwlsu/geom-semantic-3d-heritage` 内容一致）。
+
 ## 1. 数据来源
 
 | 数据 | 用途 | 规模（论文） | 原始来源 | 许可 |
